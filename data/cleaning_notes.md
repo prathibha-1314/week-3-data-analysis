@@ -1,0 +1,1 @@
+# Data cleaning notes\n\nSource dataset: 32 rows, 5 columns. Initial issues: 1 missing Date, 2 missing Calories values, and 1 exact duplicate row. Date strings are normalized and parsed; the missing Date is forward-filled. Missing Calories are median-imputed. Exact duplicate rows are removed. Derived columns are Pulse_Range, Duration_Category, and Calories_Per_Minute.\n
